@@ -1,0 +1,24 @@
+{
+  "pass": 96,
+  "fail": 0,
+  "failures": [],
+  "warnings": [],
+  "sizes": {
+    "index.html": {
+      "bytes": 14820,
+      "lines": 282
+    },
+    "css/fonts.css": {
+      "bytes": 5696,
+      "lines": 145
+    },
+    "css/style.css": {
+      "bytes": 62033,
+      "lines": 2045
+    },
+    "js/app/ui.js": {
+      "bytes": 30786,
+      "lines": 723
+    }
+  }
+}

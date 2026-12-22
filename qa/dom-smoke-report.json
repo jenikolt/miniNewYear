@@ -1,0 +1,23 @@
+{
+  "pass": 151,
+  "fail": 0,
+  "failures": [],
+  "calls": [
+    "onHotspot:tree",
+    "onAction:tree",
+    "onClosePanel",
+    "onHotspot:tv",
+    "onClosePanel",
+    "onView:table",
+    "onView:tree",
+    "onToggleMarkers:false",
+    "onToggleMarkers:true",
+    "onToggleSound:true",
+    "onToggleSound:false",
+    "onToggleSound:true",
+    "onToggleMarkers:false",
+    "onToggleMarkers:true",
+    "onHeroToast",
+    "onHeroToast"
+  ]
+}

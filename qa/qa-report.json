@@ -1,0 +1,489 @@
+{
+  "startedAt": "2026-12-21T17:46:47.793Z",
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "checks": [
+    {
+      "name": "загрузчик показан до готовности сцены",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "страница открылась по file:// и сцена готова",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ошибок сборки нет",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "8 меток в обзоре",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "6 вкладок ракурсов",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "стартовые состояния верны",
+      "ok": true,
+      "detail": "{\"treeLightsOn\":true,\"tvFrame\":0,\"tvOn\":true,\"toastAt\":-1,\"newYear\":false,\"catPettedAt\":-1,\"catPetCount\":0,\"balconyOpen\":false,\"studyLampOn\":false,\"cabinetOpen\":false,\"soundOn\":false,\"markersOn\":true,\"view\":\"overview\",\"selectedId\":null}"
+    },
+    {
+      "name": "бюджет сцены: ≤ 700 draw calls",
+      "ok": true,
+      "detail": "602"
+    },
+    {
+      "name": "бюджет сцены: ≤ 320k треугольников",
+      "ok": true,
+      "detail": "276404"
+    },
+    {
+      "name": "бюджет сцены: ≤ 16 источников света",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "name": "нет горизонтального скролла на 1440×900",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pick: стол",
+      "ok": true,
+      "detail": "{\"id\":\"table\",\"x\":829,\"y\":461}"
+    },
+    {
+      "name": "pick: шампанское",
+      "ok": true,
+      "detail": "{\"id\":\"champagne\",\"x\":902,\"y\":492}"
+    },
+    {
+      "name": "pick: кот",
+      "ok": true,
+      "detail": "{\"id\":\"cat\",\"x\":1118,\"y\":576}"
+    },
+    {
+      "name": "pick: тихая комната",
+      "ok": true,
+      "detail": "{\"id\":\"study\",\"x\":392,\"y\":433}"
+    },
+    {
+      "name": "pick: ёлка",
+      "ok": true,
+      "detail": "{\"id\":\"tree\",\"x\":693,\"y\":307}"
+    },
+    {
+      "name": "pick: стенка",
+      "ok": true,
+      "detail": "{\"id\":\"shelf\",\"x\":854,\"y\":223}"
+    },
+    {
+      "name": "клик по коту в сцене открывает его карточку",
+      "ok": true,
+      "detail": "{\"title\":\"Кот Пельмень\",\"id\":\"cat\"}"
+    },
+    {
+      "name": "вкладка «Стол»: 2 метки и активная вкладка",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "клик по метке ёлки открывает карточку и ракурс",
+      "ok": true,
+      "detail": "{\"title\":\"Ёлка-красавица\"}"
+    },
+    {
+      "name": "гирлянда гаснет",
+      "ok": true,
+      "detail": "{\"action\":\"Зажечь гирлянду\",\"status\":\"Гирлянда погашена · звезда приглушена\"}"
+    },
+    {
+      "name": "гирлянда зажигается снова",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "карточка ТВ открыта",
+      "ok": true,
+      "detail": "{\"title\":\"Поздравление с Новым годом\",\"status\":\"В эфире: Обращение Президента\"}"
+    },
+    {
+      "name": "ТВ: кадр 1 — Кремль и куранты",
+      "ok": true,
+      "detail": "{\"frame\":1,\"status\":\"В эфире: Кремль · куранты\"}"
+    },
+    {
+      "name": "ТВ: кадр 2 — поздравление с 2027 годом",
+      "ok": true,
+      "detail": "{\"frame\":2,\"status\":\"В эфире: С Новым 2027 годом!\"}"
+    },
+    {
+      "name": "карточка стенки открыта",
+      "ok": true,
+      "detail": "{\"title\":\"Советская стенка\"}"
+    },
+    {
+      "name": "сервант открылся",
+      "ok": true,
+      "detail": "{\"action\":\"Закрыть сервант\",\"status\":\"Сервант открыт — хрусталь ловит свет\"}"
+    },
+    {
+      "name": "крестик закрывает карточку",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "сервант закрылся",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CTA «Поднять бокалы» запускает тост и ракурс стола",
+      "ok": true,
+      "detail": "{\"toastAt\":25,\"view\":\"table\"}"
+    },
+    {
+      "name": "конфетти пошли",
+      "ok": true,
+      "detail": "{\"active\":true,\"settled\":false}"
+    },
+    {
+      "name": "полночь: newYear, ТВ кадр 2, часы 00:00",
+      "ok": true,
+      "detail": "{\"s\":{\"newYear\":true,\"tvFrame\":2},\"clock\":\"1 ЯНВАРЯ 2027 · 00:00\"}"
+    },
+    {
+      "name": "баннер Нового года показан",
+      "ok": true,
+      "detail": "{\"clock\":\"1 ЯНВАРЯ 2027 · 00:00\",\"banner\":true,\"ctaDone\":true,\"ctaLabel\":\"С Новым, 2027 годом!\",\"bodyNY\":true}"
+    },
+    {
+      "name": "баннер скрылся через 3.2 с",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "после полуночи ТВ показывает кадр 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "вкладка «Балкон» активна",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "карточка балкона открыта",
+      "ok": true,
+      "detail": "{\"title\":\"Зимний балкон\",\"status\":\"Дверь закрыта — в комнате тепло\"}"
+    },
+    {
+      "name": "балконная дверь открылась",
+      "ok": true,
+      "detail": "{\"slide\":1,\"action\":\"Закрыть балконную дверь\"}"
+    },
+    {
+      "name": "снег в проёме усилился",
+      "ok": true,
+      "detail": "{\"open\":0.99}"
+    },
+    {
+      "name": "балконная дверь закрылась",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "вкладка «Тихая комната»: 1 метка",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "карточка тихой комнаты открыта",
+      "ok": true,
+      "detail": "{\"title\":\"Кабинет после полуночи\",\"status\":\"Свет выключен · ноутбук включён\"}"
+    },
+    {
+      "name": "лампа в тихой комнате включилась",
+      "ok": true,
+      "detail": "{\"action\":\"Выключить лампу\",\"status\":\"Лампа включена · ноутбук светится\"}"
+    },
+    {
+      "name": "лампа выключилась",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "карточка кота открыта",
+      "ok": true,
+      "detail": "{\"title\":\"Кот Пельмень\",\"status\":\"Пельмень спит, свернувшись калачиком\"}"
+    },
+    {
+      "name": "кот поглажен и мурчит",
+      "ok": true,
+      "detail": "{\"count\":1,\"status\":\"Пельмень тихонько мурчит…\"}"
+    },
+    {
+      "name": "через 2.5 с кот снова сопит",
+      "ok": true,
+      "detail": "Пельмень довольно сопит, не открывая глаз"
+    },
+    {
+      "name": "M: метки скрываются",
+      "ok": true,
+      "detail": "{\"pressed\":\"false\",\"hidden\":true,\"state\":false}"
+    },
+    {
+      "name": "M: метки возвращаются",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "звук включён (WebAudio)",
+      "ok": true,
+      "detail": "{\"pressed\":\"true\",\"ctx\":\"running\"}"
+    },
+    {
+      "name": "аудио без ошибок и клипов",
+      "ok": true,
+      "detail": "{\"errors\":0,\"voices\":12}"
+    },
+    {
+      "name": "звук выключен",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "памятка открыта",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape закрывает памятку",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "перетаскивание вращает камеру",
+      "ok": true,
+      "detail": "0.220 → -0.299"
+    },
+    {
+      "name": "колесо приближает",
+      "ok": true,
+      "detail": "17.20 → 13.47"
+    },
+    {
+      "name": "клавиша 2 включает ракурс «Стол»",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "рендер в headless не зависает (≤ 4 с/кадр, программный SwiftShader)",
+      "ok": true,
+      "detail": "340.5 мс"
+    },
+    {
+      "name": "обновление логики за 1 с симуляции < 150 мс CPU",
+      "ok": true,
+      "detail": "11.9 мс"
+    },
+    {
+      "name": "мобильная вёрстка без горизонтального скролла",
+      "ok": true,
+      "detail": "{\"inner\":[390,844],\"scrollW\":390,\"scrollH\":844,\"hero\":{\"l\":18,\"t\":112,\"r\":372,\"b\":422},\"cta\":{\"l\":18,\"t\":368,\"r\":205,\"b\":422},\"rail\":{\"l\":10,\"t\":773,\"r\":380,\"b\":834},\"topbar\":{\"l\":0,\"t\":0,\"r\":390,\"b\":96},\"layerVisibility\":\"hidden\",\"innerW\":390}"
+    },
+    {
+      "name": "на мобильном обзор: метки уступают место герою",
+      "ok": true,
+      "detail": "hidden"
+    },
+    {
+      "name": "на мобильном ракурс «Стол»: 2 метки",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "на мобильном карточка открыта как нижний лист",
+      "ok": true,
+      "detail": "{\"panel\":{\"l\":10,\"t\":247,\"r\":380,\"b\":760,\"h\":513},\"railTop\":773,\"open\":true,\"heroVis\":\"hidden\",\"scrollW\":390}"
+    },
+    {
+      "name": "нижний лист не перекрывает планку ракурсов",
+      "ok": true,
+      "detail": "{\"bottom\":760,\"railTop\":773}"
+    },
+    {
+      "name": "на мобильном памятка открыта и помещается по ширине",
+      "ok": true,
+      "detail": "{\"open\":true,\"l\":10,\"t\":42,\"r\":380,\"b\":802,\"sw\":390}"
+    },
+    {
+      "name": "standalone-файл открылся по file://",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "standalone: нет ошибок сборки",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "standalone: все метки на месте",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "нет ошибок в консоли",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "нет необработанных ошибок страницы",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "нет внешних сетевых запросов",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "нет неудачных запросов",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "нет предупреждений WebGL/ шейдеров",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "warnings": [],
+  "externalRequests": [],
+  "requestFailures": [],
+  "screenshots": [
+    "00-loader.png",
+    "01-overview.png",
+    "02-table-view.png",
+    "03-overview-after-return.png",
+    "04-tree-panel.png",
+    "05-tree-lights-off.png",
+    "06-tv-address.png",
+    "07-tv-kremlin.png",
+    "08-tv-newyear-frame.png",
+    "09-shelf-panel.png",
+    "10-shelf-open.png",
+    "11-shelf-open-no-panel.png",
+    "12-toast-confetti.png",
+    "13-newyear-banner.png",
+    "14-after-midnight.png",
+    "15-tv-after-midnight.png",
+    "16-balcony-closed.png",
+    "17-balcony-open.png",
+    "18-study-off.png",
+    "19-study-panel-off.png",
+    "20-study-lamp-on.png",
+    "21-cat-view.png",
+    "22-cat-petted.png",
+    "23-help.png",
+    "24-overview-return.png",
+    "25-mobile-overview.png",
+    "26-mobile-table.png",
+    "27-mobile-panel.png",
+    "28-mobile-help.png",
+    "29-standalone-overview.png"
+  ],
+  "metrics": {
+    "loadMs": 20675,
+    "overview": {
+      "calls": 602,
+      "triangles": 276404,
+      "meshes": 548,
+      "instances": 2599,
+      "lights": 14,
+      "casters": 157,
+      "textures": 112,
+      "geometries": 523,
+      "programs": 74,
+      "materials": 347,
+      "points": 432
+    },
+    "final": {
+      "calls": 614,
+      "triangles": 277482,
+      "lights": 14,
+      "textures": 115,
+      "programs": 129
+    }
+  },
+  "mobile": {
+    "overview": {
+      "inner": [
+        390,
+        844
+      ],
+      "scrollW": 390,
+      "scrollH": 844,
+      "hero": {
+        "l": 18,
+        "t": 112,
+        "r": 372,
+        "b": 422
+      },
+      "cta": {
+        "l": 18,
+        "t": 368,
+        "r": 205,
+        "b": 422
+      },
+      "rail": {
+        "l": 10,
+        "t": 773,
+        "r": 380,
+        "b": 834
+      },
+      "topbar": {
+        "l": 0,
+        "t": 0,
+        "r": 390,
+        "b": 96
+      },
+      "layerVisibility": "hidden",
+      "innerW": 390
+    },
+    "panel": {
+      "panel": {
+        "l": 10,
+        "t": 247,
+        "r": 380,
+        "b": 760,
+        "h": 513
+      },
+      "railTop": 773,
+      "open": true,
+      "heroVis": "hidden",
+      "scrollW": 390
+    }
+  },
+  "standalone": {},
+  "perf": {
+    "simCpuMsPerSimSecond": 11.9,
+    "renderMs": [
+      3.5,
+      3.3,
+      1014.8
+    ],
+    "avgRenderMs": 340.5,
+    "dpr": 1
+  },
+  "finishedAt": "2026-12-21T17:49:36.614Z",
+  "passed": true
+}

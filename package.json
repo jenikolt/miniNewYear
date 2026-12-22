@@ -1,0 +1,19 @@
+{
+  "name": "miniNewYear",
+  "version": "1.0.0",
+  "description": "Двенадцать без пяти — интерактивная Three.js-миниатюра новогодней квартиры, 2027",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "qa": "node tools/qa.mjs",
+    "check": "node tools/check-modules.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "playwright-core": "^1.49.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
